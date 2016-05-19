@@ -8,6 +8,9 @@
 * [APIs Proposed](https://github.com/avyavkumar/gdal/wiki#apis-proposed)
 * [Details of Work Done](https://github.com/avyavkumar/gdal/wiki#details-of-work-done)
 
+***
+
+
 ### Topic
 Introduce Triangulated Surface, Polyhedral Surface and Triangle API in the OGRGeometry core and implement their support in OGR drivers for GDAL
 
