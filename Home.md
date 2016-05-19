@@ -18,3 +18,7 @@ The APIs that will be incorporated will be somewhat similar to the ones written.
 * [Triangle API](https://github.com/avyavkumar/gdal/wiki/Triangle-API)
 * [PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/PolyhedralSurface-API)
 * [TriangulatedSurface API](https://github.com/avyavkumar/gdal/wiki/TriangulatedSurface-API)
+
+### Details of Work Done 
+The stuff completed by me per week is listed below - 
+* [Community Bonding Period](https://github.com/avyavkumar/gdal/wiki/Community-Bonding-Period)
