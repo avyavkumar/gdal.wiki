@@ -54,7 +54,7 @@ The stuff completed by me per week is listed below -
 
 
 ### Git Branches
-The branches that have been worked on are as follows - 
+The branches that I'm working on are as follows - 
 * [Triangle API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-triangle)
 
 ***
