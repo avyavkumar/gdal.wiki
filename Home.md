@@ -7,6 +7,7 @@
 * [Timeline](https://github.com/avyavkumar/gdal/wiki#timeline)
 * [APIs Proposed](https://github.com/avyavkumar/gdal/wiki#apis-proposed)
 * [Details of Work Done](https://github.com/avyavkumar/gdal/wiki#details-of-work-done)
+* [Git Branches](https://github.com/avyavkumar/gdal/wiki#git-branches)
 
 ***
 
@@ -48,5 +49,12 @@ The APIs that will be incorporated will be somewhat similar to the ones written.
 ### Details of Work Done 
 The stuff completed by me per week is listed below - 
 * [Community Bonding Period](https://github.com/avyavkumar/gdal/wiki/Community-Bonding-Period)
+
+***
+
+
+### Git branches
+The branches that have been worked on are as follows - 
+* [Triangle API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-triangle)
 
 ***
