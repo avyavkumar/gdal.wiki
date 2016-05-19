@@ -1,0 +1,2 @@
+###### 19 May, 2016
+The Community Bonding Period preceded the coding period by one month. The main objective involved acquainting the student with code repository of the organisation, getting in touch with their mentors and laying out the guidelines of the workflow. I have done the above to the best of my ability and plan to start work immediately. Looking forward to contributing to GDAL! My mentors involve [Rob Emanuele](https://github.com/lossyrob) and [Even Rouault](https://github.com/rouault). 
