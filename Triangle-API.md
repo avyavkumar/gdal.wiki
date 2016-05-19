@@ -6,7 +6,7 @@
 // TO BE INCORPORATED IN ogr_geometry.h
 // Included in an external file for the sake of readability
 
-class CPL_DLL OGROGRTriangle : public OGRPolygon
+class CPL_DLL OGRTriangle : public OGRPolygon
 {
 
   protected:
@@ -14,10 +14,10 @@ class CPL_DLL OGROGRTriangle : public OGRPolygon
     virtual OGRBoolean isCompatibleSubType(OGRwkbGeometryType) const;
 
   public:
-    OGROGRTriangle();
-    OGROGRTriangle(const OGRPoint &p, const OGRPoint &q, const OGRPoint &r);
-    OGRTriangle(const OGROGRTriangle &other);
-    OGROGRTriangle& operator=(const OGROGRTriangle& other);
+    OGRTriangle();
+    OGRTriangle(const OGRPoint &p, const OGRPoint &q, const OGRPoint &r);
+    OGRTriangle(const OGRTriangle &other);
+    OGRTriangle& operator=(const OGRTriangle& other);
     virtual ~OGRTriangle();
 
     // IWks Interface
