@@ -42,7 +42,7 @@ class CPL_DLL OGROGRTriangle : public OGRPolygon
     // virtual OGRErr importFromWkt(char **)  and an OGRGeometry is returned
     virtual OGRErr exportToSFCGAL (char **, void*) const CPL_WARN_UNUSED_RESULT;
 
-    // Need to throw an error if these are interfaced via OGRPolyhedralSurface + make them virtual in OGRGeometry
+    // Need to throw an error if these are interfaced via OGRTriangle + make them virtual in OGRGeometry
     static GEOSContextHandle_t createGEOSContext();
     static void freeGEOSContext(GEOSContextHandle_t hGEOSCtxt);
     virtual GEOSGeom exportToGEOS(GEOSContextHandle_t hGEOSCtxt) const CPL_WARN_UNUSED_RESULT;
