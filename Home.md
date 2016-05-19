@@ -1,5 +1,8 @@
 # Google Summer of Code, 2016
 
+### Contents
+* Topic
+
 ### Topic
 Introduce Triangulated Surface, Polyhedral Surface and Triangle API in the OGRGeometry core and implement their support in OGR drivers for GDAL
 
