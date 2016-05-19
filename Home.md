@@ -14,14 +14,26 @@
 ### Topic
 Introduce Triangulated Surface, Polyhedral Surface and Triangle API in the OGRGeometry core and implement their support in OGR drivers for GDAL
 
+***
+
+
 ### Abstract 
 The current OGR core doesn't include three geometries according to OGC standards - Triangular Irregular Networks, Polyhedral Surfaces and Triangles. The work done addresses the addition of the same in OGR core as well as the introduction of support in existing OGR drivers for these geometries.
+
+***
+
 
 ### Motivation
 As of now, the [OGRGeometry](http://www.gdal.org/classOGRGeometry.html) class [the base class from which all the subtypes are derived] is limited to OGRCompoundCurve, OGRCircularString, OGRLinearRing, OGRMultiLineString, OGRMultiPoint, OGRMultiPolygon, OGRMultiCurve, OGRSimpleCurve, OGRCurvePolygon and OGRPolygon. According to the standard mentioned by OGC 06-103r4, OGR still lacks proper implementation for a PolyhedralSurface, Triangle and TriangulatedSurface. This is correspondingly reflected in drivers provided by OGR. Another aspect of implementing a suitable API for the said geometries in the core is that it will help OGR progress further in the introduction of drivers, such as CityGML which heavily utilise such network based geometries. Proper implementation of OGR's 3D geometries would also bring closer interoperability with PostGIS-based 3D functions.
 
+***
+
+
 ### Timeline
 The timeline is split into two distinct periods - the initial period will be devoted to completing and testing the API functionality and the latter will be involved in modifying select drivers in OGR core. Testing of drivers and an RFC mentioning these changes will follow subsequently. For the complete timeline, click [here](https://github.com/avyavkumar/gdal/wiki/Timeline). 
+
+***
+
 
 ### APIs Proposed 
 The APIs that will be incorporated will be somewhat similar to the ones written. As the work continues, necessary changes will be made as and when required. 
@@ -30,6 +42,11 @@ The APIs that will be incorporated will be somewhat similar to the ones written.
 * [PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/PolyhedralSurface-API)
 * [TriangulatedSurface API](https://github.com/avyavkumar/gdal/wiki/TriangulatedSurface-API)
 
+***
+
+
 ### Details of Work Done 
 The stuff completed by me per week is listed below - 
 * [Community Bonding Period](https://github.com/avyavkumar/gdal/wiki/Community-Bonding-Period)
+
+***
