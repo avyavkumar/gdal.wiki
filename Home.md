@@ -26,3 +26,10 @@ As of now, the [OGRGeometry](http://www.gdal.org/classOGRGeometry.html) class [t
 | 2 August, 2016 | 8 August, 2016    | Clean up, start testing drivers  |
 | 9 August, 2016 | 15 August, 2016    | Finish the testing of drivers and move on to documentation  |
 | 16 August, 2016 | 23 August, 2016    | Finish documentation and make a RFC  |
+
+### APIs Proposed 
+The APIs that will be incorporated will be somewhat similar to the ones written. As the work continues, necessary changes will be made as and when required. 
+
+* [Triangle API](https://github.com/avyavkumar/gdal/wiki/Triangle-API)
+* [PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/PolyhedralSurface-API)
+* [TriangulatedSurface API](https://github.com/avyavkumar/gdal/wiki/TriangulatedSurface-API)
