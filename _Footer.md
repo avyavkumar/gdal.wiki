@@ -1,1 +1,1 @@
-[Go To Top](https://github.com/avyavkumar/gdal/wiki#google-summer-of-code-2016)
+[Go To Home Page](https://github.com/avyavkumar/gdal/wiki#google-summer-of-code-2016)
