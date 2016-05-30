@@ -49,6 +49,7 @@ The APIs that will be incorporated will be somewhat similar to the ones written.
 ### Details of Work Done 
 The stuff completed by me per week is listed below - 
 * [Community Bonding Period](https://github.com/avyavkumar/gdal/wiki/Community-Bonding-Period)
+* [[ Week I ] Constructed the Triangle API](https://github.com/avyavkumar/gdal/wiki/%5B-Week-I-%5D-Constructed-the-Triangle-API)
 
 ***
 
