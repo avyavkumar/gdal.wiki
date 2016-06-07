@@ -50,6 +50,7 @@ The APIs that will be incorporated will be somewhat similar to the ones written.
 The stuff completed by me per week is listed below - 
 * [Community Bonding Period](https://github.com/avyavkumar/gdal/wiki/Community-Bonding-Period)
 * [[ Week I ] Wrote the Triangle API](https://github.com/avyavkumar/gdal/wiki/%5B-Week-I-%5D-Wrote-the-Triangle-API)
+* [[ Week II ] Integration of SFCGAL and building the API into OGR](https://github.com/avyavkumar/gdal/wiki/%5B-Week-II-%5D-Integration-of-SFCGAL-and-building-the-API-into-OGR)
 
 ***
 
