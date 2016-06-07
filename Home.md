@@ -57,6 +57,9 @@ The stuff completed by me per week is listed below -
 
 ### Git Branches
 The branches that I'm working on are as follows - 
-* [Triangle API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-triangle)
+
+| Branch   | Travis Build |
+| ------------- | ------------- | 
+| [Triangle API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-triangle) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangle)  |
 
 ***
