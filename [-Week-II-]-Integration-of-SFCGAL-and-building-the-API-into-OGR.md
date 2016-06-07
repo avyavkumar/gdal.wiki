@@ -2,5 +2,3 @@ This week, I had to modify a lot of the code written in the previous week, but n
 This week, I plan to complete writing the SWIG tests and continue/finish testing the Triangle API. I am off by a day or two according to my schedule, but thanks to the new design outlay, the workflow will be highly methodical and will take less time to complete. 
 
 The link to my Git branch      - https://github.com/avyavkumar/gdal/tree/gsoc-triangle
-
-The build status of the branch - https://travis-ci.org/avyavkumar/gdal
