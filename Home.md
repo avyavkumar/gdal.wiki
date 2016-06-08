@@ -43,6 +43,7 @@ The APIs that will be incorporated will be somewhat similar to the ones written.
 * [PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/PolyhedralSurface-API)
 * [TriangulatedSurface API](https://github.com/avyavkumar/gdal/wiki/TriangulatedSurface-API)
 
+To see the modified class diagram, click [here](https://www.dropbox.com/sh/4imwketk6b6ttmh/AAD9wPGn1NTONSFep0b1C7SMa/class-diagram.png?dl=0).
 ***
 
 
