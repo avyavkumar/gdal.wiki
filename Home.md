@@ -52,6 +52,7 @@ The stuff completed by me per week is listed below -
 * [Community Bonding Period](https://github.com/avyavkumar/gdal/wiki/Community-Bonding-Period)
 * [[ Week I ] Wrote the Triangle API](https://github.com/avyavkumar/gdal/wiki/%5B-Week-I-%5D-Wrote-the-Triangle-API)
 * [[ Week II ] Integration of SFCGAL and building the API into OGR](https://github.com/avyavkumar/gdal/wiki/%5B-Week-II-%5D-Integration-of-SFCGAL-and-building-the-API-into-OGR)
+* [[Week III] Completion of Triangle API and start of PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/%5BWeek-III%5D-Completion-of-Triangle-API-and-start-of-PolyhedralSurface-API)
 
 ***
 
@@ -62,5 +63,6 @@ The branches that I'm working on are as follows -
 |Build System | Branch   | Travis Build | Link to Travis Build |
 | ------------- | ------------- | ------------- | ------------- | 
 | Ubuntu 12.04 LTS | [Triangle API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-triangle) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangle)  | [TRAVIS build](https://travis-ci.org/avyavkumar/gdal/branches) |
+| Ubuntu 12.04 LTS |[PolyhedralSurface API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-polyhedralsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-polyhedralsurface) | [TRAVIS build](https://travis-ci.org/avyavkumar/gdal/branches) |
  
 ***
