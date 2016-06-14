@@ -52,7 +52,7 @@ The stuff completed by me per week is listed below -
 * [Community Bonding Period](https://github.com/avyavkumar/gdal/wiki/Community-Bonding-Period)
 * [[ Week I ] Wrote the Triangle API](https://github.com/avyavkumar/gdal/wiki/%5B-Week-I-%5D-Wrote-the-Triangle-API)
 * [[ Week II ] Integration of SFCGAL and building the API into OGR](https://github.com/avyavkumar/gdal/wiki/%5B-Week-II-%5D-Integration-of-SFCGAL-and-building-the-API-into-OGR)
-* [[Week III] Completion of Triangle API and start of PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/%5BWeek-III%5D-Completion-of-Triangle-API-and-start-of-PolyhedralSurface-API)
+* [[Week III ] Completion of Triangle API and start of PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/%5BWeek-III%5D-Completion-of-Triangle-API-and-start-of-PolyhedralSurface-API)
 
 ***
 
