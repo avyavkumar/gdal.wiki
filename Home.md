@@ -61,9 +61,13 @@ The stuff completed by me per week is listed below -
 ### Git Branches
 The branches that I'm working on are as follows - 
 
-|Build System | Branch   | Travis Build | Link to Travis Build |
-| ------------- | ------------- | ------------- | ------------- | 
-| Ubuntu 12.04 LTS | [Triangle API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-triangle) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangle)  | [TRAVIS build](https://travis-ci.org/avyavkumar/gdal/branches) |
-| Ubuntu 12.04 LTS |[PolyhedralSurface API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-polyhedralsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-polyhedralsurface) | [TRAVIS build](https://travis-ci.org/avyavkumar/gdal/branches) |
+|Build System | Branch   | Travis Build |
+| ------------- | ------------- | ------------- |
+| Ubuntu 12.04 LTS | [gsoc-trunk Branch](https://github.com/avyavkumar/gdal/tree/gsoc-trunk) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-trunk)  |
+| Ubuntu 12.04 LTS | [Triangle API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-triangle) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangle)  |
+| Ubuntu 12.04 LTS |[PolyhedralSurface API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-polyhedralsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-polyhedralsurface) |
+| Ubuntu 12.04 LTS |[TriangulatedSurface API Branch](https://github.com/avyavkumar/gdal/tree/gsoc-triangulatedsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangulatedsurface) |
+
+For more details - check out the complete log of [TRAVIS builds](https://travis-ci.org/avyavkumar/gdal/branches)
  
 ***
