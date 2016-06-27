@@ -1,1 +1,1 @@
-The TIN API was completed last week. I plan to start on PostGIS driver, GDAL's implementation of it and introduce the new APIs in it in this week. 
+The TIN API was completed last week. I plan to start on PostGIS driver, study GDAL's implementation of it and introduce the new APIs in it this week. 
