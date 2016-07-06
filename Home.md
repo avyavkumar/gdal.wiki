@@ -55,6 +55,7 @@ The stuff completed by me per week is listed below -
 * [[ Week III ] Completion of Triangle API and start of PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/%5BWeek-III%5D-Completion-of-Triangle-API-and-start-of-PolyhedralSurface-API)
 * [[ Week IV ] Completion of PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/%5BWeek-IV%5D-Completion-of-PolyhedralSurface-API)
 * [[ Week V ] Completion of TriangulatedSurface API](https://github.com/avyavkumar/gdal/wiki/%5BWeek-V%5D-Completion-of-TriangulatedSurface-API)
+* [[ Week VI ] Completion of PostGIS integration](https://github.com/avyavkumar/gdal/wiki/%5B-Week-VI-%5D-Completion-of-PostGIS-integration)
 
 ***
 
