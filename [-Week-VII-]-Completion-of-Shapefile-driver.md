@@ -1,0 +1,2 @@
+This week, I modified the existing Shapefile implementation to include references to the new API. 
+_TODO_ - Completion of MultiPatch. It is not strictly required, but it will give add a new dimension to the existing capability. 
