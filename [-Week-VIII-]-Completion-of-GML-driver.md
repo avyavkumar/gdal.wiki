@@ -1,0 +1,1 @@
+This week, I worked on updating the GML driver in OGR implementation. Some testing occurred this week, and the remaining will be concluded in the next week. 
