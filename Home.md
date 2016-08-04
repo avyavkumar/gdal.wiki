@@ -56,6 +56,10 @@ The stuff completed by me per week is listed below -
 * [[ Week IV ] Completion of PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/%5BWeek-IV%5D-Completion-of-PolyhedralSurface-API)
 * [[ Week V ] Completion of TriangulatedSurface API](https://github.com/avyavkumar/gdal/wiki/%5BWeek-V%5D-Completion-of-TriangulatedSurface-API)
 * [[ Week VI ] Completion of PostGIS integration](https://github.com/avyavkumar/gdal/wiki/%5B-Week-VI-%5D-Completion-of-PostGIS-integration)
+* [[ Week VII ] Completion of Shapefile driver](https://github.com/avyavkumar/gdal/wiki/%5B-Week-VII-%5D-Completion-of-Shapefile-driver)
+* [[ Week VIII ] Completion of GML driver](https://github.com/avyavkumar/gdal/wiki/%5B-Week-VIII-%5D-Completion-of-GML-driver)
+* [[ Week IX ] Testing of all major drivers written so far](https://github.com/avyavkumar/gdal/wiki/%5B-Week-IX-%5D-Testing-of-all-major-drivers-written-so-far)
+
 
 ***
 
