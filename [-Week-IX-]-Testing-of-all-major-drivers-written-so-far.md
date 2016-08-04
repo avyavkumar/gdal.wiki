@@ -1,0 +1,1 @@
+This week, I tested PostGIS, ShapeFile and GML drivers I had written. Some special cases (mainly empty geometries) were taken care of, as well as other driver-specific boundary conditions. 
