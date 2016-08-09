@@ -1,0 +1,1 @@
+This week, after a lot of head scratching and referencing docs, I modified the driver for DXF to include the capability to read a Polyface Mesh. Testing as well as final documentation will follow during the next week. 
