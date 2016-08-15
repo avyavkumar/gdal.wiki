@@ -64,19 +64,27 @@ The stuff completed by me per week is listed below -
 
 ***
 
-
 ### Git Branches
 The branches that I'm working on are as follows - 
 
 |Build System | Branch   | Travis Build |
 | ------------- | ------------- | ------------- |
-| Ubuntu 12.04 LTS | [Trunk Branch (contains all the work)](https://github.com/avyavkumar/gdal/tree/gsoc-trunk-branch) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-trunk-branch)  |
+| Ubuntu 12.04 LTS | [Trunk Branch](https://github.com/avyavkumar/gdal/tree/gsoc-trunk-branch) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-trunk-branch)
 | Ubuntu 12.04 LTS |[TriangulatedSurface API](https://github.com/avyavkumar/gdal/tree/gsoc-triangulatedsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangulatedsurface) |
 | Ubuntu 12.04 LTS | [Triangle API](https://github.com/avyavkumar/gdal/tree/gsoc-triangle) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangle)  |
-| Ubuntu 12.04 LTS |[PolyhedralSurface API](https://github.com/avyavkumar/gdal/tree/gsoc-polyhedralsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-polyhedralsurface) |
+| Ubuntu 12.04 LTS |[PolyhedralSurface API](https://github.com/avyavkumar/gdal/tree/gsoc-polyhedralsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-polyhedralsurface) | 
 | Ubuntu 12.04 LTS |[Drivers](https://github.com/avyavkumar/gdal/tree/gsoc-drivers) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-drivers) |
 | Ubuntu 12.04 LTS |[Documentation](https://github.com/avyavkumar/gdal/tree/gsoc-documentation) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-documentation) |
 
 For more details - check out the complete log of [TRAVIS builds of all branches](https://travis-ci.org/avyavkumar/gdal/branches)
  
 ***
+
+### List of commits 
+
+* [Triangle API](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-triangle)
+* [PolyhedralSurface API](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-polyhedralsurface) 
+* [TriangulatedSurface API](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-triangulatedsurface)
+* [Drivers](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-drivers)
+* [Documentation](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-documentation)
+* [Trunk ](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-trunk-branch)
