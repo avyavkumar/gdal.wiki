@@ -8,6 +8,7 @@
 * [APIs Proposed](https://github.com/avyavkumar/gdal/wiki#apis-proposed)
 * [Details of Work Done](https://github.com/avyavkumar/gdal/wiki#details-of-work-done)
 * [Git Branches](https://github.com/avyavkumar/gdal/wiki#git-branches)
+* [List of Commits](https://github.com/avyavkumar/gdal/wiki#list-of-commits)
 
 ***
 
