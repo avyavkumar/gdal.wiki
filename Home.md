@@ -69,12 +69,13 @@ The branches that I'm working on are as follows -
 
 |Build System | Branch   | Travis Build |
 | ------------- | ------------- | ------------- |
-| Ubuntu 12.04 LTS | [Trunk Branch (contains all the work)](https://github.com/avyavkumar/gdal/tree/gsoc-trunk) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-trunk)  |
+| Ubuntu 12.04 LTS | [Trunk Branch (contains all the work)](https://github.com/avyavkumar/gdal/tree/gsoc-trunk-branch) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-trunk-branch)  |
 | Ubuntu 12.04 LTS |[TriangulatedSurface API](https://github.com/avyavkumar/gdal/tree/gsoc-triangulatedsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangulatedsurface) |
 | Ubuntu 12.04 LTS | [Triangle API](https://github.com/avyavkumar/gdal/tree/gsoc-triangle) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-triangle)  |
 | Ubuntu 12.04 LTS |[PolyhedralSurface API](https://github.com/avyavkumar/gdal/tree/gsoc-polyhedralsurface) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-polyhedralsurface) |
 | Ubuntu 12.04 LTS |[Drivers](https://github.com/avyavkumar/gdal/tree/gsoc-drivers) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-drivers) |
+| Ubuntu 12.04 LTS |[Documentation](https://github.com/avyavkumar/gdal/tree/gsoc-documentation) | ![Build Status](https://travis-ci.org/avyavkumar/gdal.svg?branch=gsoc-documentation) |
 
-For more details - check out the complete log of [TRAVIS builds](https://travis-ci.org/avyavkumar/gdal/branches)
+For more details - check out the complete log of [TRAVIS builds of all branches](https://travis-ci.org/avyavkumar/gdal/branches)
  
 ***
