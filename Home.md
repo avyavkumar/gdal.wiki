@@ -60,6 +60,7 @@ The stuff completed by me per week is listed below -
 * [[ Week VIII ] Completion of GML driver](https://github.com/avyavkumar/gdal/wiki/%5B-Week-VIII-%5D-Completion-of-GML-driver)
 * [[ Week IX ] Testing of all major drivers written so far](https://github.com/avyavkumar/gdal/wiki/%5B-Week-IX-%5D-Testing-of-all-major-drivers-written-so-far)
 * [[ Week X ] Completion of DXF driver](https://github.com/avyavkumar/gdal/wiki/%5B-Week-X-%5D-Completion-of-DXF-driver)
+* [[ Week XI ] Completion of DXF changes and Documentation](https://github.com/avyavkumar/gdal/wiki/%5BWeek-XI%5D-Completion-of-DXF-changes-and-Documentation)
 
 ***
 
