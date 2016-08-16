@@ -83,9 +83,9 @@ For more details - check out the complete log of [TRAVIS builds of all branches]
 
 ### List of commits 
 
-* [Triangle API](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-triangle)
-* [PolyhedralSurface API](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-polyhedralsurface) 
-* [TriangulatedSurface API](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-triangulatedsurface)
-* [Drivers](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-drivers)
-* [Documentation](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-documentation)
-* [Trunk ](https://github.com/OSGeo/gdal/compare/trunk...avyavkumar:gsoc-trunk-branch)
+* [Triangle API](https://github.com/avyavkumar/gdal/commits/gsoc-triangle?author=avyavkumar)
+* [PolyhedralSurface API](https://github.com/avyavkumar/gdal/commits/gsoc-polyhedralsurface?author=avyavkumar) 
+* [TriangulatedSurface API](https://github.com/avyavkumar/gdal/commits/gsoc-triangulatedsurface?author=avyavkumar)
+* [Drivers](https://github.com/avyavkumar/gdal/commits/gsoc-drivers?author=avyavkumar)
+* [Documentation](https://github.com/avyavkumar/gdal/commits/gsoc-documentation?author=avyavkumar)
+* [Trunk ](https://github.com/avyavkumar/gdal/commits/gsoc-trunk-branch?author=avyavkumar&page=1)
