@@ -9,6 +9,7 @@
 * [Details of Work Done](https://github.com/avyavkumar/gdal/wiki#details-of-work-done)
 * [Git Branches](https://github.com/avyavkumar/gdal/wiki#git-branches)
 * [List of Commits](https://github.com/avyavkumar/gdal/wiki#list-of-commits)
+* [Link to the Pull Request](https://github.com/avyavkumar/gdal/wiki/Home/_edit#link-to-the-pull-request)
 
 ***
 
@@ -89,3 +90,9 @@ For more details - check out the complete log of [TRAVIS builds of all branches]
 * [Drivers](https://github.com/avyavkumar/gdal/commits/gsoc-drivers?author=avyavkumar)
 * [Documentation](https://github.com/avyavkumar/gdal/commits/gsoc-documentation?author=avyavkumar)
 * [Trunk ](https://github.com/avyavkumar/gdal/commits/gsoc-trunk-branch?author=avyavkumar&page=1)
+
+***
+
+### Link to the Pull Request
+
+The PR can be accessed [here](https://github.com/OSGeo/gdal/pull/146).
