@@ -38,7 +38,7 @@ The timeline is split into two distinct periods - the initial period will be dev
 
 
 ### APIs Proposed 
-The APIs that will be incorporated will be somewhat similar to the ones written. As the work continues, necessary changes will be made as and when required. 
+The APIs that will be incorporated will be somewhat similar to the ones mentioned below. As the work continues, necessary changes will be made as and when required. 
 
 * [Triangle API](https://github.com/avyavkumar/gdal/wiki/Triangle-API)
 * [PolyhedralSurface API](https://github.com/avyavkumar/gdal/wiki/PolyhedralSurface-API)
