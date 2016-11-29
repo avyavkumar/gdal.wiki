@@ -10,6 +10,7 @@
 * [Git Branches](https://github.com/avyavkumar/gdal/wiki#git-branches)
 * [List of Commits](https://github.com/avyavkumar/gdal/wiki#list-of-commits)
 * [Link to the Pull Request](https://github.com/avyavkumar/gdal/wiki/Home/_edit#link-to-the-pull-request)
+* [RFC]
 
 ***
 
@@ -96,3 +97,9 @@ For more details - check out the complete log of [TRAVIS builds of all branches]
 ### Link to the Pull Request
 
 The PR can be accessed [here](https://github.com/OSGeo/gdal/pull/146).
+
+***
+
+### Link to the RFC
+
+The official RFC can be accessed [here](https://trac.osgeo.org/gdal/wiki/rfc64_triangle_polyhedralsurface_tin). 
